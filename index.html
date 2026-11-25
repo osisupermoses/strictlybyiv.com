@@ -447,9 +447,9 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
 <dialog class="film" id="film" aria-label="How StrictlyByIV works">
   <div class="film-box">
     <button class="film-close" type="button" data-film-close aria-label="Close video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    <video class="film-video" controls playsinline preload="none" width="1920" height="1080" data-poster="/assets/film/film-poster.webp?v=1">
-      <source src="/assets/film/film.av1.mp4?v=1" type='video/mp4; codecs="av01.0.08M.08"'>
-      <source src="/assets/film/film.h264.mp4?v=1" type="video/mp4">
+    <video class="film-video" controls playsinline preload="none" width="1920" height="1080" data-poster="/assets/film/film-poster.webp?v=2">
+      <source src="/assets/film/film.av1.mp4?v=2" type='video/mp4; codecs="av01.0.08M.08"'>
+      <source src="/assets/film/film.h264.mp4?v=2" type="video/mp4">
     </video>
     <div class="film-end" hidden>
       <p class="film-end-title">Plan it. Book it. Relax.</p>
@@ -474,14 +474,14 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">How payment works</p>
-      <h2>Your money waits until the job is done.</h2>
-      <p>You pay through StrictlyByIV, not into a stranger's account. We hold it, and the provider is paid after they've delivered.</p>
+      <h2>You decide when the provider gets paid.</h2>
+      <p>You pay through StrictlyByIV, not into a stranger's account. We hold it, and you choose when to release it: early, once you're happy, or after the event.</p>
     </div>
     <ol class="timeline">
       <li><div class="n">1</div><h3>Book and pay</h3><p>Agree the price in the app, then pay a deposit or the full amount, whichever the provider asks for.</p><span class="tag">Held by StrictlyByIV</span></li>
       <li><div class="n">2</div><h3>Pay any balance</h3><p>If you paid a deposit, settle the rest before the event. Every payment shows up on the booking.</p><span class="tag">Still held</span></li>
       <li><div class="n">3</div><h3>Enjoy your event</h3><p>Your provider delivers. If something goes wrong, open a dispute from the booking before the payment is released.</p><span class="tag">Disputes pause payment</span></li>
-      <li class="last"><div class="n">4</div><h3>Provider gets paid</h3><p>Payment is released after a short <a href="/legal/payments-refunds-payouts/#payouts">protection window</a> once your event ends, or sooner if you confirm everything went well.</p><span class="tag">Paid only to verified providers</span></li>
+      <li class="last"><div class="n">4</div><h3>Provider gets paid</h3><p>You can release payment whenever you choose, even before the event. If you don't, it's released after a short <a href="/legal/payments-refunds-payouts/#payouts">protection window</a> once your event ends.</p><span class="tag">Paid only to verified providers</span></li>
     </ol>
   </div>
 </section>
@@ -601,7 +601,7 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
       <details><summary>Where is it available?</summary><p>Providers can list from anywhere in Nigeria. You can plan from anywhere too, including if you're organising an event back home from abroad.</p></details>
       <details><summary>What happens if a provider doesn't deliver?</summary><p>Open a dispute from the booking before the payment is released. The payment is put on hold while our team reviews it.</p></details>
       <details><summary>How do I list my business?</summary><p>Download the app, create an account and set up your provider profile. Once it's reviewed, clients can find and book you.</p></details>
-      <details><summary>As a provider, do I have to wait until after the event to get paid?</summary><p>No. Once the booking is confirmed, you can request a payout any time, even before the event, and your client can release part of the payment early or all of it by confirming the job is done. If they do nothing, it is released automatically after a short protection window once the event ends. The details are in our <a href="/legal/payments-refunds-payouts/#payouts">payment, refund and payout policy</a>.</p></details>
+      <details><summary>As a provider, do I have to wait until after the event to get paid?</summary><p>No. Your client can release your payment whenever they choose, even before the event, and you can ask them to with Request Payout once they're able to. If they do nothing, it is released automatically after a short protection window once the event ends. The details are in our <a href="/legal/payments-refunds-payouts/#payouts">payment, refund and payout policy</a>.</p></details>
     </div>
   </div>
 </section>
@@ -749,7 +749,7 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
   if(!dlg)return;
   var v=dlg.querySelector(".film-video"),end=dlg.querySelector(".film-end"),get=dlg.querySelector(".film-get"),opener=null;
   if(typeof dlg.showModal!=="function"){
-    openers.forEach(function(b){b.addEventListener("click",function(){location.href="/assets/film/film.h264.mp4?v=1"})});
+    openers.forEach(function(b){b.addEventListener("click",function(){location.href="/assets/film/film.h264.mp4?v=2"})});
     return;
   }
   function start(){end.hidden=true;try{v.currentTime=0}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){})}
