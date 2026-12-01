@@ -1,7 +1,7 @@
 /* Theme control: Auto / Light / Dark.
    Expanded screens get the sliding pill (the app's own component); Medium and Compact get a
    one-button dial that cycles. The choice lives on <html data-theme>, which every page's tokens already
-   honour, and in localStorage under "sbiv-theme" (absent = Auto). See /assets/theme.js. */
+   honour, and in localStorage under "sbiv-theme" (absent = Light, the default). See /assets/theme.js. */
 
 /* A forced choice also sets the browser's own parts (scrollbars, inputs, autofill), which the
    pages' "light dark" meta would otherwise take from the device. */

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#4D0316">
-  <script>(function(){try{var t=localStorage.getItem("sbiv-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem("sbiv-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark");else if(t==="auto")document.documentElement.removeAttribute("data-theme")}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="StrictlyByIV">
 <meta property="og:url" content="https://www.strictlybyiv.com/who-its-for/">
@@ -169,7 +169,7 @@ footer .wrap{display:grid;grid-template-columns:1.2fr 2fr;gap:2rem}
   footer{padding-block:36px 28px}
 }
 </style>
-  <link rel="stylesheet" href="/assets/theme.css?v=2" />
+  <link rel="stylesheet" href="/assets/theme.css?v=3" />
 </head>
 <body>
 <header class="nav" id="top">
@@ -385,6 +385,6 @@ footer .wrap{display:grid;grid-template-columns:1.2fr 2fr;gap:2rem}
 <script>
   (function(){var nav=document.querySelector(".nav");function s(){nav.classList.toggle("scrolled",window.scrollY>8)}window.addEventListener("scroll",s,{passive:true});s()})();
 </script>
-<script src="/assets/theme.js?v=2" defer></script>
+<script src="/assets/theme.js?v=3" defer></script>
 </body>
 </html>

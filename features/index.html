@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#4D0316">
-  <script>(function(){try{var t=localStorage.getItem("sbiv-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <script>(function(){try{var t=localStorage.getItem("sbiv-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark");else if(t==="auto")document.documentElement.removeAttribute("data-theme")}catch(e){}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="StrictlyByIV">
 <meta property="og:url" content="https://www.strictlybyiv.com/features/">
@@ -159,7 +159,7 @@ footer .wrap{display:grid;grid-template-columns:1.2fr 2fr;gap:2rem}
   footer{padding-block:36px 28px}
 }
 </style>
-  <link rel="stylesheet" href="/assets/theme.css?v=2" />
+  <link rel="stylesheet" href="/assets/theme.css?v=3" />
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.strictlybyiv.com/features/","url":"https://www.strictlybyiv.com/features/","name":"StrictlyByIV features","description":"Everything in the StrictlyByIV app: budgets, checklists, team collaboration, booking planners, vendors and venues, RSVPs, live guest check-in and chat.","isPartOf":{"@id":"https://www.strictlybyiv.com/#website"},"about":{"@id":"https://www.strictlybyiv.com/#app"}},{"@type":"MobileApplication","@id":"https://www.strictlybyiv.com/#app","name":"StrictlyByIV: Event Planner","operatingSystem":"Android","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"downloadUrl":"https://play.google.com/store/apps/details?id=com.dervlabs.strictlybyiv","publisher":{"@id":"https://www.strictlybyiv.com/#organization"},"featureList":["Plan several events at once: weddings, birthdays, naming ceremonies, burials, graduations, concerts, conferences, religious and corporate events","Multi-day events with a cover photo, location and map","Checklist with starter tasks for each event type, due dates, assignees and reminders","Budget with categories and planned, quoted, committed, paid and outstanding amounts, plus overspend warnings","Booking payments flow into the budget automatically","Guest list with plus-ones, VIP and other categories, table numbers and notes","Import guests from a CSV file or your phone contacts, and export to CSV","Personal invitation link for every guest, no app needed","RSVPs: attending, maybe or declined, with plus-ones, dietary notes, deadlines and dress code","QR entry passes for guests who are coming","Live guest check-in by QR scan or by name, with several people checking in at once","Live arrivals and an arrival timeline for the event","Team collaboration: invite family, co-hosts, committees and a planner by phone, email or link","Editor and viewer access, with control over who sees guests, budget, checklist, bookings and chat","Find and compare planners, vendors (120+ kinds) and venues (40 kinds) across Nigeria","Filter by state and LGA, price, venue capacity and verified providers","Book planners, vendors and venues: request, counter-offer and accept in the app","Pay in full or pay a deposit and the balance later, through Paystack","Payment held until you release it, or until after the event, with disputes if something goes wrong","Ratings and reviews from people who booked","Chat: one-to-one, per booking and event group chats, with photos, files, video, replies and reactions","Push notifications and reply to messages from the notification","Provider profiles with packages, prices, add-ons, FAQs, policies and a photo gallery","Venue capacity, types and amenities such as generator, borehole water and parking","Shareable web page for every provider and public event","Provider payouts to a Nigerian bank account","Verified identity and registered business badges","Pro plans: profile analytics, more listings and photos, and featured placement","Sign in with email, phone number or Google","Light and dark mode, block and report, and delete your account in the app"]}]}</script>
 </head>
 <body>
@@ -319,6 +319,6 @@ footer .wrap{display:grid;grid-template-columns:1.2fr 2fr;gap:2rem}
 <script>
   (function(){var nav=document.querySelector(".nav");function s(){nav.classList.toggle("scrolled",window.scrollY>8)}window.addEventListener("scroll",s,{passive:true});s()})();
 </script>
-<script src="/assets/theme.js?v=2" defer></script>
+<script src="/assets/theme.js?v=3" defer></script>
 </body>
 </html>

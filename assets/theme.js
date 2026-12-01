@@ -1,5 +1,6 @@
-/* Theme control: Auto / Light / Dark. Markup lives in each page header (.theme-ctl);
-   the saved choice is applied before first paint by a small inline script in each <head>. */
+/* Theme control: Auto / Light / Dark. Markup lives in each page header (.theme-ctl).
+   Light is the default: every page ships <html data-theme="light">, and a small inline script in
+   each <head> swaps in a saved "dark" or "auto" before first paint. */
 (function () {
   var root = document.documentElement;
   var KEY = "sbiv-theme";
@@ -10,9 +11,9 @@
   function saved() {
     try {
       var t = localStorage.getItem(KEY);
-      return t === "light" || t === "dark" ? t : "auto";
+      return t === "auto" || t === "dark" ? t : "light";
     } catch (e) {
-      return "auto";
+      return "light";
     }
   }
 
@@ -36,12 +37,15 @@
     });
   }
 
-  function set(mode) {
+  function apply(mode) {
     if (mode === "auto") root.removeAttribute("data-theme");
     else root.setAttribute("data-theme", mode);
+  }
+
+  function set(mode) {
+    apply(mode);
     try {
-      if (mode === "auto") localStorage.removeItem(KEY);
-      else localStorage.setItem(KEY, mode);
+      localStorage.setItem(KEY, mode);
     } catch (e) {}
     render(mode);
   }
@@ -66,8 +70,7 @@
   window.addEventListener("storage", function (e) {
     if (e.key !== KEY) return;
     var mode = saved();
-    if (mode === "auto") root.removeAttribute("data-theme");
-    else root.setAttribute("data-theme", mode);
+    apply(mode);
     render(mode);
   });
 
