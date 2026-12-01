@@ -82,6 +82,9 @@
   .nav .nav-help { display: none; }
   .nav .theme-dial { width: 36px; height: 36px; }
 }
+@media (max-width: 379px) {
+  .nav .nav-explore { display: none; }
+}
 @media (max-width: 360px) {
   .nav .wrap { gap: .5rem; }
   .nav .nav-actions { gap: .5rem; }

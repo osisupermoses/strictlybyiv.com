@@ -88,21 +88,29 @@ p{margin:0}
 .btn-wine{background:var(--wine);color:var(--on-wine)}
 .btn-wine:hover{background:var(--wine-2)}
 .nav-actions{display:flex;align-items:center;gap:1.1rem}
-.nav-help{display:none;font-size:.95rem;font-weight:500;color:var(--ink-2);text-decoration:none}
-.nav-help:hover{color:var(--wine)}
+.nav-explore{display:none;font-size:.95rem;font-weight:600;color:var(--wine);text-decoration:none;white-space:nowrap}
+.nav-explore:hover{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:1100px){.nav ul{gap:1rem;font-size:.9rem}}
-@media (max-width:960px){.nav ul{display:none}.nav-help{display:inline}}
+@media (max-width:960px){.nav ul{display:none}.nav-explore{display:inline}}
 .nav .btn{white-space:nowrap}
-@media (max-width:420px){.nav .wrap{gap:.6rem}.nav-actions{gap:.8rem}.nav .btn{padding:.7rem .95rem;font-size:.9rem}.wordmark{font-size:1.18rem;gap:.45rem}.wordmark img{width:30px;height:30px}}
+@media (max-width:420px){.nav .wrap{gap:.5rem}.nav-actions{gap:.55rem}.nav .btn{padding:.66rem .82rem;font-size:.86rem}.nav-explore{font-size:.86rem}.wordmark{font-size:1.12rem;gap:.4rem}.wordmark img{width:28px;height:28px}}
 
 /* Hero */
-.hero{padding-block:clamp(32px,6vw,72px) clamp(48px,7vw,96px)}
+.hero{padding-block:clamp(24px,4.5vw,56px) clamp(44px,6vw,88px)}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
-.hero h1{font-size:var(--step-4);color:var(--wine);margin-top:1rem}
+.hero h1{font-size:var(--step-4);color:var(--wine);margin-top:.85rem}
 .hero h1 em{font-style:normal;color:var(--gold)}
-.hero .lede{font-size:var(--step-1);color:var(--ink-2);max-width:34ch;margin-top:1.4rem;line-height:1.55}
-.hero-cta{margin-top:2rem;display:flex;flex-direction:column;gap:1rem}
-.promise{display:flex;align-items:center;gap:.6rem;font-size:.95rem;color:var(--ink-2);margin-top:1.6rem}
+.hero .lede{font-size:var(--step-1);color:var(--ink-2);max-width:34ch;margin-top:1.15rem;line-height:1.52}
+.hero-cta{margin-top:1.6rem;display:flex;flex-direction:column;gap:.85rem}
+.hero-web{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.hero-pill{display:inline-flex;align-items:center;gap:.4rem;padding:.58rem 1.05rem;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--wine);font-size:.92rem;font-weight:600;line-height:1.2;text-decoration:none;transition:border-color .18s,background .18s,transform .15s}
+.hero-pill:hover{border-color:var(--wine);transform:translateY(-1px)}
+.hero-pill--soft{background:var(--bg-2);color:var(--ink)}
+.hero-pill--soft:hover{color:var(--wine)}
+.sec-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem;margin-top:clamp(24px,3.5vw,36px)}
+.sec-link{font-size:.96rem;font-weight:600;color:var(--wine);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.sec-link:hover{text-decoration-color:var(--wine)}
+.promise{display:flex;align-items:center;gap:.6rem;font-size:.95rem;color:var(--ink-2);margin-top:1.25rem}
 .promise svg{flex:none;color:var(--gold)}
 .hero-copy{min-width:0}
 
@@ -119,7 +127,7 @@ p{margin:0}
 .mobile-cta,.alt-store{display:none}
 .alt-store{font-size:.9rem;color:var(--ink-3);text-align:center;margin-top:-.2rem}
 .alt-store a{color:var(--ink-2);font-weight:600}
-@media (max-width:640px){.mobile-cta{display:flex;padding-block:1.05rem;font-size:1rem}.alt-store{display:block}.hero-stores{display:none}}
+@media (max-width:640px){.mobile-cta{display:flex;padding-block:1.05rem;font-size:1rem}.alt-store{display:block}.hero-stores{display:none}.hero-web{justify-content:center}.hero-pill{font-size:.9rem;padding:.56rem .95rem}.sec-actions{flex-direction:column;align-items:stretch;text-align:center}.sec-actions .btn{padding-block:1rem;font-size:1rem}}
 
 /* Arch + phone */
 .stage{position:relative;display:grid;place-items:center;min-width:0}
@@ -388,7 +396,7 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
 .chip{animation:rise .7s .5s cubic-bezier(.2,.7,.2,1) both}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.strictlybyiv.com/#organization","name":"StrictlyByIV","legalName":"DERVLABS LTD","url":"https://www.strictlybyiv.com/","logo":"https://www.strictlybyiv.com/assets/strictlybyiv-app-icon.png","description":"Plan your event and book trusted vendors, venues and planners across Nigeria. Your payment is held until you release it, or until after your event.","email":"support@strictlybyiv.com","sameAs":["https://www.instagram.com/strictlybyiv_ng","https://www.tiktok.com/@strictlybyiv_ng","https://www.facebook.com/profile.php?id=61596509243294","https://www.linkedin.com/company/strictlybyiv/","https://x.com/strictlybyiv_ng"],"areaServed":{"@type":"Country","name":"Nigeria"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"support@strictlybyiv.com","areaServed":"NG","availableLanguage":"en"}},{"@type":"WebSite","@id":"https://www.strictlybyiv.com/#website","url":"https://www.strictlybyiv.com/","name":"StrictlyByIV","inLanguage":"en-NG","publisher":{"@id":"https://www.strictlybyiv.com/#organization"}},{"@type":"MobileApplication","@id":"https://www.strictlybyiv.com/#app","name":"StrictlyByIV: Event Planner","operatingSystem":"iOS, Android","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"downloadUrl":["https://apps.apple.com/app/id6761930760","https://play.google.com/store/apps/details?id=com.dervlabs.strictlybyiv"],"publisher":{"@id":"https://www.strictlybyiv.com/#organization"}}]}</script>
-  <link rel="stylesheet" href="/assets/theme.css?v=3" />
+  <link rel="stylesheet" href="/assets/theme.css?v=4" />
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -398,20 +406,19 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
   <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m7.8 12.3 2.8 2.8 5.6-5.8"/></symbol>
 </svg>
 
-<header class="nav">
+<header class="nav" id="top">
   <div class="wrap">
     <a class="wordmark" href="#top" aria-label="StrictlyByIV home"><img src="/assets/home/icon.png" alt=""><span class="wm">StrictlyBy<b>IV</b></span></a>
     <ul>
       <li><a href="/explore">Explore</a></li>
+      <li><a href="/list">List your business</a></li>
       <li><a href="/who-its-for/">Who it's for</a></li>
       <li><a href="#protection">How payment works</a></li>
-      <li><a href="#plan">Plan</a></li>
-      <li><a href="#book">Book</a></li>
-      <li><a href="#providers">For providers</a></li>
+      <li><a href="/features/">Features</a></li>
       <li><a href="/help/">Help</a></li>
     </ul>
     <div class="nav-actions">
-      <a class="nav-help" href="/help/">Help</a>
+      <a class="nav-explore" href="/explore">Explore</a>
       <span class="theme-ctl"><span class="theme-pill" role="group" aria-label="Theme" data-mode="auto"><span class="thumb"></span><button type="button" data-set="auto" aria-pressed="true" aria-label="Auto theme" title="Auto: follow this device"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg></button><button type="button" data-set="light" aria-pressed="false" aria-label="Light theme" title="Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></button><button type="button" data-set="dark" aria-pressed="false" aria-label="Dark theme" title="Dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></span><button class="theme-dial" type="button" data-mode="auto" aria-label="Theme: Auto. Tap to change."><span class="ic ic-auto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg></span><span class="ic ic-light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></span><span class="ic ic-dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></span><span class="theme-tip" aria-hidden="true">Auto</span></button></span>
       <a class="btn btn-wine js-smart" href="#download">Get the app</a>
     </div>
@@ -432,9 +439,13 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
           <a class="store" data-store="ios" href="https://apps.apple.com/app/id6761930760"><svg><use href="#i-apple"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
           <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.dervlabs.strictlybyiv"><svg><use href="#i-play"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
         </div>
+        <div class="hero-web" aria-label="Use StrictlyByIV on the web">
+          <a class="hero-pill" href="/explore">Browse providers <span aria-hidden="true">→</span></a>
+          <a class="hero-pill hero-pill--soft" href="/list">List your business free <span aria-hidden="true">→</span></a>
+        </div>
         <button class="watch-btn" type="button" data-film-open aria-haspopup="dialog"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span><span>Watch how it works <small>1:26 · see a real booking, start to finish</small></span></button>
       </div>
-      <p class="promise"><svg width="20" height="20"><use href="#i-shield"/></svg>Your payment is held until after your event, unless you choose to release it sooner.</p>
+      <p class="promise"><svg width="20" height="20"><use href="#i-shield"/></svg>You decide when the provider gets paid — held safely until you release it, or shortly after your event.</p>
     </div>
     <div class="stage">
       <div class="arch" aria-hidden="true"></div>
@@ -545,6 +556,10 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
       <figure><div class="shot"><img src="/assets/home/chat.webp" alt="A chat with a provider" loading="lazy" decoding="async" width="600" height="1298"></div><figcaption><h3>Talk it through in the app</h3><p>Ask questions and agree the terms in one chat. Providers can counter-offer, and once you book, your vendors share one group chat for the event.</p></figcaption></figure>
       <figure><div class="shot"><img src="/assets/home/payments.webp" alt="Booking payments with deposit and balance" loading="lazy" decoding="async" width="600" height="1298"></div><figcaption><h3>Track every payment</h3><p>Deposit, balance and what's due when, on each booking.</p></figcaption></figure>
     </div>
+    <div class="sec-actions">
+      <a class="btn btn-wine" href="/explore">Explore vendors, venues &amp; planners <span aria-hidden="true">→</span></a>
+      <a class="sec-link" href="/list">Are you a provider? List your business free</a>
+    </div>
   </div>
 </section>
 
@@ -578,7 +593,7 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
         <li><svg width="22" height="22"><use href="#i-check"/></svg><div><strong>Start free</strong><span>List for free. Upgrade to Pro when you want more.</span></div></li>
       </ul>
       <div class="kinds" aria-label="Who can list"><span>Caterers</span><span>Decorators</span><span>Photographers</span><span>DJs &amp; MCs</span><span>Event centres</span><span>Planners</span></div>
-      <div class="band-cta"><a class="btn btn-gold js-smart" href="#download">List your business, free</a><small>Set up your profile in the app.</small></div>
+      <div class="band-cta"><a class="btn btn-gold" href="/list">List your business, free</a><small>Publish on the web in ~2 minutes — no app needed first.</small></div>
     </div>
     <div class="stage" aria-hidden="true">
       <div class="arch"></div>
@@ -594,14 +609,14 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
       <h2>Good to know</h2>
     </div>
     <div>
-      <details open><summary>What is StrictlyByIV?</summary><p>An event planning app for Nigeria. You plan the whole event in one place, with your checklist, budget and guest list, and you book vendors, venues and planners through it. Your payment is held by StrictlyByIV and goes to the provider when you release it, which can be before the event, or automatically shortly after it. Your guests get invitations and QR entry passes, and providers get bookings and payouts. <a href="/features/">See every feature</a>.</p></details>
+      <details open><summary>What is StrictlyByIV?</summary><p>An event planning app for Nigeria. You plan the whole event in one place, with your checklist, budget and guest list, and you book vendors, venues and planners through it. Your payment is held by StrictlyByIV and goes to the provider when you release it, which can be before the event, or automatically shortly after it. Your guests get invitations and QR entry passes, and providers get bookings and payouts. <a href="/explore">Browse providers</a> or <a href="/features/">see every feature</a>.</p></details>
       <details><summary>Why is it called StrictlyByIV?</summary><p>IV stands for invitation. We started as a way to send invitations and check guests in at the door, strictly by invitation. The app now covers the whole event, from planning and budgeting to booking the people who make it happen, but we kept the name.</p></details>
       <details><summary>Is StrictlyByIV free?</summary><p>Yes. The app is free to download and planning is free for hosts, with room for up to 500 guests per event. You only pay for the bookings you make.</p></details>
       <details><summary>Do my guests need the app?</summary><p>No. Each guest gets a personal invitation link that opens in any browser. They reply there, and if they're coming, they get a QR entry pass for the door.</p></details>
       <details><summary>Can more than one person check guests in?</summary><p>Yes. Anyone on your team with access to the guest list can scan passes at the same time, at different gates. A pass that has already been used is flagged.</p></details>
       <details><summary>Where is it available?</summary><p>Providers can list from anywhere in Nigeria. You can plan from anywhere too, including if you're organising an event back home from abroad.</p></details>
       <details><summary>What happens if a provider doesn't deliver?</summary><p>Open a dispute from the booking before the payment is released. The payment is put on hold while our team reviews it.</p></details>
-      <details><summary>How do I list my business?</summary><p>Download the app, create an account and set up your provider profile. Once it's reviewed, clients can find and book you.</p></details>
+      <details><summary>How do I list my business?</summary><p><a href="/list">List your business free on the web</a> in about 2 minutes with photos, pricing and your location — or set up your profile in the app. Once your listing is live, you get a shareable link and clients can find and book you.</p></details>
       <details><summary>As a provider, do I have to wait until after the event to get paid?</summary><p>No. Your client can release your payment whenever they choose, even before the event, and you can ask them to with Request Payout once they're able to. If they do nothing, it is released automatically after a short protection window once the event ends. The details are in our <a href="/legal/payments-refunds-payouts/#payouts">payment, refund and payout policy</a>.</p></details>
     </div>
   </div>
@@ -653,7 +668,7 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
       <ul class="social" aria-label="StrictlyByIV on social media"><li><a href="https://www.instagram.com/strictlybyiv_ng" rel="me noopener" aria-label="StrictlyByIV on Instagram" title="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></li><li><a href="https://www.tiktok.com/@strictlybyiv_ng" rel="me noopener" aria-label="StrictlyByIV on TikTok" title="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li><li><a href="https://www.facebook.com/profile.php?id=61596509243294" rel="me noopener" aria-label="StrictlyByIV on Facebook" title="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li><li><a href="https://www.linkedin.com/company/strictlybyiv/" rel="me noopener" aria-label="StrictlyByIV on LinkedIn" title="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 4.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452z"/></svg></a></li><li><a href="https://x.com/strictlybyiv_ng" rel="me noopener" aria-label="StrictlyByIV on X" title="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a></li></ul>
     </div>
     <div class="fcols">
-      <div><h4>App</h4><a href="https://apps.apple.com/app/id6761930760">App Store</a><a href="https://play.google.com/store/apps/details?id=com.dervlabs.strictlybyiv">Google Play</a><a href="/features/">Features</a><a href="/who-its-for/">Who it's for</a><a href="/explore">Browse vendors</a><a href="#providers">For providers</a></div>
+      <div><h4>Marketplace &amp; App</h4><a href="/explore">Explore providers</a><a href="/list">List your business</a><a href="https://apps.apple.com/app/id6761930760">App Store</a><a href="https://play.google.com/store/apps/details?id=com.dervlabs.strictlybyiv">Google Play</a><a href="/features/">Features</a><a href="/who-its-for/">Who it's for</a></div>
       <div><h4>Support</h4><a href="/help/">Help centre</a><a href="/account/delete/">Delete your account</a><a href="mailto:support@strictlybyiv.com">support@strictlybyiv.com</a></div>
       <div><h4>Legal</h4><a href="/legal/terms/">Terms</a><a href="/legal/privacy/">Privacy</a><a href="/legal/payments-refunds-payouts/">Payments &amp; refunds</a><a href="/legal/community-guidelines/">Community guidelines</a></div>
     </div>
