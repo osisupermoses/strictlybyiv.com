@@ -647,6 +647,7 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
           <label class="opt"><input type="radio" name="AUDIENCE" value="2"> I'm a vendor, venue or planner</label>
         </fieldset>
         <div style="display:none" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGdTvudH3SZzfUTw" data-theme="auto" style="margin-top:.9rem;display:flex;justify-content:center"></div>
         <input type="hidden" name="locale" value="en">
         <input type="hidden" name="html_type" value="simple">
         <p class="keep-msg" role="status" aria-live="polite"></p>
@@ -676,6 +677,7 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
   </div>
 </footer>
 
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>
 // Email updates: submit to Brevo in place (it allows our origin and answers JSON), then show the
 // confirm-your-email note. Without JS the form posts normally and Brevo shows its own page.
@@ -688,14 +690,16 @@ dialog.film::backdrop{background:rgba(15,8,10,.84);-webkit-backdrop-filter:blur(
     e.preventDefault();
     var v=email.value.trim();
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){say("Please enter a valid email address.",true);email.focus();return}
+    var fd=new FormData(form);
+    if(!fd.get("cf-turnstile-response")){say("Please complete the quick verification check above.",true);return}
     email.value=v;btn.disabled=true;btn.textContent="Sending…";say("");
-    fetch(form.action+"?isAjax=1",{method:"POST",body:new FormData(form)})
+    fetch(form.action+"?isAjax=1",{method:"POST",body:fd})
       .then(function(r){return r.json().catch(function(){return{}}).then(function(d){return{ok:r.ok,d:d}})})
       .then(function(res){
         if(res.ok&&res.d.success!==false){box.classList.add("is-done");box.querySelector(".keep-done").focus();return}
         throw 0;
       })
-      .catch(function(){say("That didn't go through. Please try again in a moment.",true)})
+      .catch(function(){if(window.turnstile)try{window.turnstile.reset()}catch(err){}say("That didn't go through. Please try again in a moment.",true)})
       .then(function(){btn.disabled=false;btn.textContent="Keep me posted"});
   });
 })();
