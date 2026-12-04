@@ -78,6 +78,7 @@
 /* Homepage-style nav (.nav): never squeeze the wordmark, whose text otherwise spills into the
    next item; give the dial room on phones. Help stays in the footer and the FAQ. */
 .nav .wordmark { flex-shrink: 0; }
+.wordmark img { border-radius: 9px; box-shadow: 0 0 0 1px rgba(222, 178, 92, .22); }
 @media (max-width: 440px) {
   .nav .nav-help { display: none; }
   .nav .theme-dial { width: 36px; height: 36px; }
