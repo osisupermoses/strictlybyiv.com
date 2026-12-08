@@ -1,5 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /explore?*type=
+Disallow: /explore?*category=
+Disallow: /explore?*state=
+Disallow: /explore?*lga=
+Disallow: /explore?*verified=
+Disallow: /explore?*sort=
+Disallow: /explore?*q=
 
 Sitemap: https://www.strictlybyiv.com/sitemap.xml
 Sitemap: https://www.strictlybyiv.com/public-pages/sitemaps/index.xml
