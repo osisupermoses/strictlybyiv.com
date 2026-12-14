@@ -54,7 +54,7 @@
         <aside class="status-card" aria-label="Document status">
           <span class="meta-label">Document status</span>
           <strong>In effect</strong>
-          <p>Effective date: October 5, 2026<br />Last updated: November 4, 2026</p>
+          <p>Effective date: October 5, 2026<br />Last updated: December 14, 2026</p>
         </aside>
       </section>
 
@@ -89,6 +89,7 @@
 
           <section class="section" id="information">
             <h2>2. Information we collect</h2>
+            <p>You can browse planners, vendors, and venues in the app without an account. While you are signed out we do not know who you are: only the technical information below applies, and the rest of this section applies once you create an account or sign in.</p>
             <p><strong>Information you give us</strong></p>
             <ul>
               <li><strong>Account details:</strong> your name, email address, phone number, password (stored only as a one-way hash), profile photo, and the roles you use, such as host, planner, vendor, or venue.</li>
@@ -118,6 +119,7 @@
               <li><strong>Crash and error reports (always on):</strong> stack traces, device and operating-system details, your account identifier, and diagnostic log lines at the time of the error. While analytics is on, they also list the screens you opened and actions you took just before the error. Crash reports do not include your messages, guest lists, or the content of your requests.</li>
               <li><strong>App platform and version:</strong> when you use the app while signed in, we record which platform you used (Android, iOS, or desktop), the app version, and when you first and last used it on that platform, linked to your account. We use this to keep older versions working, decide when to stop supporting them, and count how many people use each platform. We don't record your device model, IP address, or location with it. This is separate from app analytics and is not affected by the analytics setting.</li>
               <li><strong>Refer and earn fraud checks:</strong> a random identifier for each installation of the app, stored only as a one-way keyed hash and linked to your account, so we can tell when an inviter and the person they invited use the same phone; and a one-way keyed hash of a payout account number, so one bank account can't be registered by two people. On Android, if you install the app from an invite link, Google Play tells the app which invite brought you; the app keeps only the invite code from it. If you tap Paste where the app asks for an invite code, it reads your clipboard at that moment only, and never otherwise.</li>
+              <li><strong>Counting profile views:</strong> the app sends that same random installation identifier with each request it makes to our servers, whether or not you are signed in. When you browse without signing in, we use it only to count a provider's profile views and search appearances once per installation per day, so two people browsing count as two. For this we keep it only as a one-way hash, never as it was sent, and it is not linked to a name, an email address, or an account. If one internet address shows more than 20 installations for the same provider in a day, the rest are counted together as one. When you are signed in, a view is counted once a day for your account instead. Providers see these counts as totals only, never who viewed them.</li>
               <li><strong>App integrity checks:</strong> tokens from Google Play Integrity or Apple App Attest confirming that requests come from a genuine copy of the app.</li>
               <li><strong>IP address:</strong> used for a short time to rate-limit sign-in and other sensitive requests and to protect the service from abuse.</li>
             </ul>
@@ -206,6 +208,7 @@
               <li><strong>Verification codes and password-reset links:</strong> deleted within a day after they expire or are used. Sign-in sessions expire after 7 days.</li>
               <li><strong>Email updates:</strong> until you unsubscribe or ask us to remove you. Sign-ups that are never confirmed are never added to our mailing list.</li>
               <li><strong>App platform and version records:</strong> while your account is open; deleted when you delete your account, or after 400 days without use.</li>
+              <li><strong>Profile view counts:</strong> the hashed identifiers we use to count a view once a day are deleted after 7 days. The totals shown to providers are kept.</li>
               <li><strong>Analytics and crash data:</strong> app analytics data is kept for 2 months; crash reports are kept for 90 days. Website analytics is kept in full by Cloudflare for 7 days, then only as a reduced sample, and we can view it for up to 6 months.</li>
               <li><strong>Backups:</strong> deleted data may remain in encrypted backups until those backups expire in the normal cycle.</li>
             </ul>
