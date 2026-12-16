@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Return to StrictlyByIV</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; margin: 0; padding: 32px 20px; text-align: center; color: #1b1b1f; }
+  h1 { font-size: 22px; margin: 24px 0 8px; }
+  p { color: #555; font-size: 15px; }
+  a.btn { display: block; margin: 28px auto 12px; max-width: 360px; padding: 16px; border-radius: 12px;
+          background: #4d0011; color: #fff; text-decoration: none; font-weight: 600; font-size: 17px; }
+  #seen { font: 12px ui-monospace, monospace; color: #777; word-break: break-all; margin-top: 32px; }
+</style>
+</head>
+<body>
+  <h1>All done here</h1>
+  <p>Go back to StrictlyByIV to carry on.</p>
+  <a id="return" class="btn" href="strictlybyiv-trial://liveness-return">Return to StrictlyByIV</a>
+  <p id="seen"></p>
+<script>
+  (function () {
+    var scheme = /Android/i.test(navigator.userAgent) ? 'strictlybyiv-trial' : 'strictlybyiv-local';
+    var m = /(?:^#|&)scheme=(strictlybyiv-(?:local|staging|trial))(?:&|$)/.exec(location.hash);
+    if (m) scheme = m[1];
+    var target = scheme + '://liveness-return' + location.search;
+    document.getElementById('return').setAttribute('href', target);
+    document.getElementById('seen').textContent = 'Page query: ' + (location.search || '(none)');
+    if (!/(?:^#|&)noauto(?:&|$)/.test(location.hash)) {
+      setTimeout(function () { window.location.href = target; }, 400);
+    }
+  })();
+</script>
+</body>
+</html>
