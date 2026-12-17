@@ -18,11 +18,11 @@
 <body>
   <h1>All done here</h1>
   <p>Go back to StrictlyByIV to carry on.</p>
-  <a id="return" class="btn" href="strictlybyiv-trial://liveness-return">Return to StrictlyByIV</a>
+  <a id="return" class="btn" href="strictlybyiv-local://liveness-return">Return to StrictlyByIV</a>
   <p id="seen"></p>
 <script>
   (function () {
-    var scheme = /Android/i.test(navigator.userAgent) ? 'strictlybyiv-trial' : 'strictlybyiv-local';
+    var scheme = 'strictlybyiv-local';
     var m = /(?:^#|&)scheme=(strictlybyiv-(?:local|staging|trial))(?:&|$)/.exec(location.hash);
     if (m) scheme = m[1];
     var target = scheme + '://liveness-return' + location.search;
