@@ -55,7 +55,7 @@
         <aside class="status-card" aria-label="Article status">
           <span class="meta-label">Help article</span>
           <strong>Booking lifecycle</strong>
-          <p>Last updated: September 26, 2026<br />Support: <a href="mailto:support@strictlybyiv.com">support@strictlybyiv.com</a></p>
+          <p>Last updated: December 30, 2026<br />Support: <a href="mailto:support@strictlybyiv.com">support@strictlybyiv.com</a></p>
         </aside>
       </section>
 
@@ -120,23 +120,28 @@
           <section class="section" id="cancellation">
             <h2>4. Cancellation and disputes</h2>
             <p>If self-serve cancellation is available, the booking detail screen shows a cancellation action. This usually means the booking can be cancelled without support review, such as before successful payment or within an eligible refund window.</p>
-            <p>If the booking is paid and no longer self-serve cancellable, the app may show an open-dispute or support-review action instead. You will choose whether the service was not provided, was not as agreed, involves a payment or refund issue, or is another issue, then describe what happened.</p>
+            <p>If the booking is paid and no longer self-serve cancellable, the app shows <strong>Report a problem</strong> while money is still held (and no payout transfer is already on its way). You choose whether the service was not provided, was not as agreed, involves a payment or refund issue, or is something else, then describe what happened.</p>
             <p><strong>If a provider cannot deliver.</strong> A provider cannot cancel a confirmed booking themselves — once you have paid, unwinding it is not their decision alone. They should message you through the app to explain, and either of you can contact support. If support does unwind the booking, everything StrictlyByIV still holds is refunded to you in full and the provider keeps none of it. Anything already transferred to them beforehand needs support review, since transfers cannot be reversed automatically.</p>
-            <p><strong>If a balance goes unpaid.</strong> On a deposit-and-balance booking, a balance left unpaid past its deadline does not end the booking by itself. The provider chooses: extend the deadline (at most twice, seven days at a time, never past the event) or close the booking. If nobody acts, it closes automatically when the service starts — except while the booking is under review, when the balance is paused. On a close, the provider keeps the deposit you have already paid, up to a ceiling of 50% of the total booking value, and anything above that ceiling returns to you. The ceiling is measured against the whole booking rather than against the deposit, so on the more common deposits — half the booking or less — the provider keeps all of it and nothing comes back. The deposit is what holds your date. A payment still inside its own 24-hour refund window is returned in full and is not affected by this.</p>
+            <p><strong>If a balance goes unpaid.</strong> On a deposit-and-balance booking, a balance left unpaid past its deadline does not end the booking by itself. The provider chooses: extend the deadline (at most twice, seven days at a time, never past the event) or close the booking. If nobody acts, it closes automatically when the service starts — except while the booking is under review, when the balance is paused. On a close, the provider keeps the deposit you have already paid, up to a ceiling of 50% of the total booking value, and anything still held above that ceiling returns to you. Money you already released early cannot be refunded. A payment still inside its own 24-hour refund window is returned in full and is not affected by this.</p>
             <ul>
-              <li>Review the confirmation copy before cancelling or opening a dispute.</li>
+              <li>Review the confirmation copy before cancelling or reporting a problem.</li>
               <li>When a booking is under review, unsubmitted payout is held while support reviews the issue, and any balance still due is paused: it can't be paid and its deadline doesn't run.</li>
-              <li>Support decides whether the booking goes ahead, is completed, or is cancelled, and how held money is divided — all to one side, or split. Refunds and the provider's share are released when the review is decided; a booking that goes ahead returns to its normal payout timing. If the booking is marked completed with a balance still unpaid, that balance stays payable for 7 days.</li>
-              <li>A deposit that was already released to the provider is not refunded by this dispute workflow.</li>
+              <li>Support decides whether the booking goes ahead, is completed, or is cancelled, and how held money is divided — all to one side, or split. Refunds and the provider's share are released when the review is decided; a booking that goes ahead returns to its normal payout timing (and you can report another problem later if a new issue comes up while money is held). Decisions that cancel or complete the booking are final. If the booking is marked completed with a balance still unpaid, that balance stays payable for 7 days.</li>
+              <li>Money already released to the provider is not refunded by this dispute workflow.</li>
               <li>Cancelled bookings may still remain visible for history, payment records, or support context.</li>
             </ul>
           </section>
 
           <section class="section" id="completion">
-            <h2>5. Completion</h2>
-            <p>Completion actions become available once required payments succeed — the booker does not have to wait for the event. The booker may use <strong>Confirm Booking Complete</strong> at any time, including before the event, to authorize immediate processing of <em>all</em> eligible held payment, including the retained share that would otherwise wait until after the service. Releasing this way is final and cannot be refunded or disputed, so the app asks the booker to acknowledge before confirming. If a payment is still inside its 24-hour refund window, its release is authorized but only processed once that window closes.</p>
-            <p>The provider may use <strong>Request Payout</strong> to record fulfillment and ask the booker to confirm — including before the event and while a balance is still outstanding. Provider request is optional, moves no money, and does not start, delay, or reset automatic payout. If no financial block exists and the booker does not confirm, the funds still held after any early instalments (see the payout policy) become payout-eligible 24 hours after service ends.</p>
-            <p>If anything is incomplete, incorrect, or needs review, do not confirm completion or request payout. Message the other party or open support review before funds are released.</p>
+            <h2>5. Releasing payment and completion</h2>
+            <p>The booker decides when held money goes to the provider — StrictlyByIV only holds it when you don't release it yourself. Two actions are available on a confirmed booking:</p>
+            <ul>
+              <li><strong>Release payment</strong> (available once the 24-hour refund window closes, without completing the booking): sends your whole deposit, or 75% of a full payment (keeping 25% held). A balance stays held until completion or automatic release.</li>
+              <li><strong>Confirm service completion</strong> (available at any time once every payment has been made, including before the event): releases <em>all</em> remaining held payment to the provider. If a payment is still inside its 24-hour refund window, the release is scheduled straight away and goes out as soon as that window closes.</li>
+            </ul>
+            <p>Releasing payment early or confirming completion is final — once money is paid out, it cannot be refunded or disputed, so the app asks the booker to acknowledge before confirming.</p>
+            <p>The provider may use <strong>Request payout</strong> once the booker has money they can release (after a deposit's refund window closes, or once every payment is in) — including before the event — to record delivery and prompt the booker to release or confirm. Requesting payout is optional, moves no money, and never starts, delays, or resets automatic payout. If no block exists and the booker does not release it sooner, all eligible held money releases automatically 24 hours after the service ends.</p>
+            <p>If anything is incomplete, incorrect, or needs review, do not release payment, confirm completion, or request payout. Message the other party or tap <strong>Report a problem</strong> before funds are released.</p>
           </section>
 
           <section class="section" id="messages">
